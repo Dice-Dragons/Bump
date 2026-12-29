@@ -3,6 +3,11 @@
     "description": "[DD] Bump",
     "type": "xenforo-addon",
     "license": "proprietary",
+    "keywords": [
+        "bump",
+        "threads",
+        "forums"
+    ],
     "homepage": "https://forum.dice-dragons.de",
     "authors": [
         {
@@ -12,5 +17,8 @@
     ],
     "require": {
         "php": ">=8.2.0"
+    },
+    "extra": {
+        "dd-tier": "free"
     }
 }
