@@ -3,6 +3,9 @@
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg) ![XenForo](https://img.shields.io/badge/XenForo-2.3%2B-orange.svg) ![PHP](https://img.shields.io/badge/PHP-8.2%2B-qt.svg)
 
+> [!WARNING]
+> This add-on is discontinued and has been superseded by **[[DD] Development Tools](https://forum.dice-dragons.de/downloads/development-tools.192/)**, which now includes the full version-bumping functionality (`dd-dt:bump`, `dd:bump`, `cv6:bump`).
+
 **[DD] Bump** is a developer CLI tool for XenForo 2.3 that automates semantic version bumping for add-ons according to official XenForo standards.
 
 ## Features
